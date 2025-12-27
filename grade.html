@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher Grading Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1><strong>🧑‍🏫 Teacher Grading Panel</strong></h1>
+</header>
+
+<main class="main-content">
+    <div class="form-box grading-box">
+
+        <h2 class="section-title">Select Student & Subject</h2>
+
+        <label>Student Roll Number</label>
+        <select id="studentSelect">
+            <option value="">-- Select Roll Number --</option>
+        </select>
+
+        <label>Subject</label>
+        <select id="subjectSelect" onchange="showStudentAssignments()">
+            <option value="">-- Select Subject --</option>
+        </select>
+
+        <div id="teacherAssignmentBox"></div>
+
+        <button style="margin-top:30px;" onclick="logout()">Logout</button>
+
+    </div>
+</main>
+
+<footer class="footer">© 2025 Assignment Management System</footer>
+<script src="script.js"></script>
+</body>
+</html>
